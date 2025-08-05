@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../OneDrive/Desktop/resturant"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "resturant"
+	}
+}
